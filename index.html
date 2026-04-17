@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>पीएमश्री जि. प. उ. प्रा. शाळा, देवाडा</title>
+    
+    <!-- Google Fonts: Mukta for Marathi -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Mukta', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#1e3a8a', // Deep Blue
+                        secondary: '#f59e0b', // Amber/Orange
+                        accent: '#10b981', // Emerald Green
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Mukta', sans-serif;
+        }
+        .hero-pattern {
+            background-color: #1e3a8a;
+            background-image: linear-gradient(rgba(30, 58, 138, 0.8), rgba(30, 58, 138, 0.8)), url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <!-- Navigation Bar -->
+    <nav class="bg-white shadow-md fixed w-full z-50 top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center gap-3">
+                        <!-- School Logo Placeholder -->
+                        <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white text-xl font-bold border-2 border-secondary">
+                            <i class="fa-solid fa-school"></i>
+                        </div>
+                        <div>
+                            <h1 class="text-xl md:text-2xl font-bold text-primary leading-tight">पीएमश्री जि. प. उ. प्रा. शाळा, देवाडा</h1>
+                            <p class="text-xs md:text-sm text-gray-600 font-semibold">पं.स. राजुरा, जि. चंद्रपूर</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-primary font-semibold transition">मुखपृष्ठ</a>
+                    <a href="#about" class="text-gray-700 hover:text-primary font-semibold transition">शाळेबद्दल</a>
+                    <a href="#activities" class="text-gray-700 hover:text-primary font-semibold transition">आमचे उपक्रम</a>
+                    <a href="#gallery" class="text-gray-700 hover:text-primary font-semibold transition">छायाचित्रे</a>
+                    <a href="#contact" class="bg-secondary text-white px-5 py-2 rounded-full font-bold hover:bg-yellow-600 transition shadow-lg">संपर्क करा</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-primary focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-100">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 text-base font-semibold text-gray-700 hover:text-primary hover:bg-gray-50">मुखपृष्ठ</a>
+                <a href="#about" class="block px-3 py-2 text-base font-semibold text-gray-700 hover:text-primary hover:bg-gray-50">शाळेबद्दल</a>
+                <a href="#activities" class="block px-3 py-2 text-base font-semibold text-gray-700 hover:text-primary hover:bg-gray-50">आमचे उपक्रम</a>
+                <a href="#gallery" class="block px-3 py-2 text-base font-semibold text-gray-700 hover:text-primary hover:bg-gray-50">छायाचित्रे</a>
+                <a href="#contact" class="block px-3 py-2 text-base font-semibold text-secondary hover:text-yellow-600 hover:bg-gray-50">संपर्क करा</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-pattern min-h-screen flex items-center pt-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full text-center md:text-left">
+            <div class="md:w-2/3">
+                <span class="inline-block py-1 px-3 rounded-full bg-secondary/20 text-secondary border border-secondary font-bold text-sm mb-4 backdrop-blur-sm">
+                    राष्ट्रीय शैक्षणिक धोरण २०२० अंतर्गत
+                </span>
+                <h2 class="text-4xl md:text-6xl font-extrabold text-white mb-4 leading-tight">
+                    ज्ञानाच्या पंखांनी <br> <span class="text-secondary">घेऊ उंच भरारी!</span>
+                </h2>
+                <p class="text-lg md:text-xl text-gray-200 mb-8 font-medium max-w-2xl">
+                    पीएमश्री जिल्हा परिषद उच्च प्राथमिक शाळा, देवाडा येथे आपले सहर्ष स्वागत आहे. विद्यार्थ्यांना गुणवत्तापूर्ण आणि आधुनिक शिक्षण देण्यासाठी आम्ही कटिबद्ध आहोत.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#activities" class="bg-secondary text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-yellow-600 transition duration-300 text-center text-lg">
+                        शालेय उपक्रम पहा
+                    </a>
+                    <a href="#about" class="bg-white text-primary font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-100 transition duration-300 text-center text-lg border-2 border-white">
+                        अधिक माहिती
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Wave Divider -->
+        <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
+            <svg class="relative block w-full h-12 md:h-24" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,119.2,201.5,114.54,242.45,111.83,283.47,105.7,321.39,56.44Z" class="fill-gray-50"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Stats/Highlights -->
+    <section class="py-10 bg-gray-50 relative z-20 -mt-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="bg-white rounded-2xl p-6 text-center shadow-lg border-b-4 border-primary card-hover transition duration-300">
+                    <div class="text-primary text-4xl mb-3"><i class="fa-solid fa-users"></i></div>
+                    <h3 class="text-3xl font-bold text-gray-800">१५०+</h3>
+                    <p class="text-gray-600 font-semibold mt-1">विद्यार्थी</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 text-center shadow-lg border-b-4 border-secondary card-hover transition duration-300">
+                    <div class="text-secondary text-4xl mb-3"><i class="fa-solid fa-chalkboard-user"></i></div>
+                    <h3 class="text-3xl font-bold text-gray-800">८+</h3>
+                    <p class="text-gray-600 font-semibold mt-1">तज्ज्ञ शिक्षक</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 text-center shadow-lg border-b-4 border-accent card-hover transition duration-300">
+                    <div class="text-accent text-4xl mb-3"><i class="fa-solid fa-computer"></i></div>
+                    <h3 class="text-3xl font-bold text-gray-800">१००%</h3>
+                    <p class="text-gray-600 font-semibold mt-1">डिजिटल सुविधा</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 text-center shadow-lg border-b-4 border-red-500 card-hover transition duration-300">
+                    <div class="text-red-500 text-4xl mb-3"><i class="fa-solid fa-trophy"></i></div>
+                    <h3 class="text-3xl font-bold text-gray-800">१०+</h3>
+                    <p class="text-gray-600 font-semibold mt-1">वार्षिक पुरस्कार</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&q=80&w=800" alt="शाळेची इमारत" class="rounded-2xl shadow-2xl z-10 relative">
+                        <div class="absolute -bottom-6 -right-6 w-full h-full border-4 border-secondary rounded-2xl z-0"></div>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <h4 class="text-secondary font-bold text-xl mb-2">आमच्याबद्दल</h4>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-primary mb-6">पीएमश्री शाळा - उद्याच्या भारताची पायाभरणी</h2>
+                    <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+                        चंद्रपूर जिल्ह्यातील राजुरा पंचायत समिती अंतर्गत येणारी <strong>देवाडा</strong> येथील आमची शाळा 'पीएमश्री' (PM SHRI) योजनेंतर्गत निवडली गेली आहे. या माध्यमातून शाळेत अत्याधुनिक भौतिक सुविधा, डिजिटल वर्गखोल्या आणि विद्यार्थ्यांच्या सर्वांगीण विकासासाठी अनुकूल वातावरण तयार केले जात आहे.
+                    </p>
+                    <ul class="space-y-3 mb-8 text-gray-700 font-medium">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-accent mt-1"></i>
+                            <span>राष्ट्रीय शैक्षणिक धोरण (NEP 2020) ची प्रभावी अंमलबजावणी.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-accent mt-1"></i>
+                            <span>खेळ व कृतीतून शिक्षण (Play & Activity Based Learning).</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-accent mt-1"></i>
+                            <span>पर्यावरणपूरक 'ग्रीन स्कूल' (Green School) उपक्रम.</span>
+                        </li>
+                    </ul>
+                    <a href="#activities" class="text-primary font-bold hover:text-secondary transition flex items-center gap-2">
+                        आमचे उपक्रम पहा <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section id="activities" class="py-16 md:py-24 bg-blue-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h4 class="text-secondary font-bold text-xl mb-2">शालेय नोंदी</h4>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-primary mb-4">शाळेचे विविध उपक्रम</h2>
+                <p class="text-gray-600 text-lg">विद्यार्थ्यांच्या सर्वांगीण विकासासाठी आमच्या शाळेत वर्षभर विविध शैक्षणिक, सांस्कृतिक व सामाजिक उपक्रम राबवले जातात.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Activity 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover transition duration-300 flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80&w=600" alt="वृक्षारोपण" class="w-full h-48 object-cover">
+                    <div class="p-6 flex-grow">
+                        <div class="text-accent text-sm font-bold mb-2"><i class="fa-solid fa-leaf mr-1"></i> पर्यावरण</div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">वृक्षारोपण व संवर्धन</h3>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">शाळेच्या परिसरात आणि गावात विद्यार्थ्यांच्या मदतीने वृक्षारोपण केले जाते. प्रत्येक विद्यार्थ्याला एका झाडाचे पालकत्व दिले जाते.</p>
+                        <button class="mt-auto text-primary font-bold text-sm hover:text-secondary transition border-b border-primary hover:border-secondary pb-1 inline-block">सविस्तर पहा</button>
+                    </div>
+                </div>
+
+                <!-- Activity 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover transition duration-300 flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&q=80&w=600" alt="विज्ञान प्रदर्शन" class="w-full h-48 object-cover">
+                    <div class="p-6 flex-grow">
+                        <div class="text-blue-500 text-sm font-bold mb-2"><i class="fa-solid fa-flask mr-1"></i> विज्ञान</div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">विज्ञान प्रदर्शन</h3>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">विद्यार्थ्यांमधील वैज्ञानिक दृष्टिकोन वाढीस लागावा यासाठी दरवर्षी तालुका व जिल्हास्तरीय विज्ञान प्रदर्शनात सहभाग व आयोजन केले जाते.</p>
+                        <button class="mt-auto text-primary font-bold text-sm hover:text-secondary transition border-b border-primary hover:border-secondary pb-1 inline-block">सविस्तर पहा</button>
+                    </div>
+                </div>
+
+                <!-- Activity 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover transition duration-300 flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&q=80&w=600" alt="क्रीडा स्पर्धा" class="w-full h-48 object-cover">
+                    <div class="p-6 flex-grow">
+                        <div class="text-secondary text-sm font-bold mb-2"><i class="fa-solid fa-medal mr-1"></i> क्रीडा</div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">क्रीडा महोत्सव व योग</h3>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">शारीरिक सुदृढतेसाठी विविध मैदानी खेळ, क्रीडा स्पर्धा आणि नियमित योगाभ्यास वर्गांचे आयोजन शाळेत केले जाते.</p>
+                        <button class="mt-auto text-primary font-bold text-sm hover:text-secondary transition border-b border-primary hover:border-secondary pb-1 inline-block">सविस्तर पहा</button>
+                    </div>
+                </div>
+
+                <!-- Activity 4 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover transition duration-300 flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=600" alt="डिजिटल शिक्षण" class="w-full h-48 object-cover">
+                    <div class="p-6 flex-grow">
+                        <div class="text-purple-600 text-sm font-bold mb-2"><i class="fa-solid fa-laptop-code mr-1"></i> तंत्रज्ञान</div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">डिजिटल ई-लर्निंग</h3>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">स्मार्ट टीव्ही, टॅब्लेट आणि संगणक लॅबच्या साहाय्याने विद्यार्थ्यांना आधुनिक तंत्रज्ञानावर आधारित ई-लर्निंग सुविधा दिली जाते.</p>
+                        <button class="mt-auto text-primary font-bold text-sm hover:text-secondary transition border-b border-primary hover:border-secondary pb-1 inline-block">सविस्तर पहा</button>
+                    </div>
+                </div>
+
+                <!-- Activity 5 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover transition duration-300 flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1511632765486-a01c80cb8fa6?auto=format&fit=crop&q=80&w=600" alt="सांस्कृतिक कार्यक्रम" class="w-full h-48 object-cover">
+                    <div class="p-6 flex-grow">
+                        <div class="text-pink-500 text-sm font-bold mb-2"><i class="fa-solid fa-masks-theater mr-1"></i> कला व संस्कृती</div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">सांस्कृतिक कार्यक्रम</h3>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">विद्यार्थ्यांच्या कलागुणांना वाव देण्यासाठी स्नेहसंमेलन, लोककला सादरीकरण व विविध जयंती/पुण्यतिथी साजरी केली जाते.</p>
+                        <button class="mt-auto text-primary font-bold text-sm hover:text-secondary transition border-b border-primary hover:border-secondary pb-1 inline-block">सविस्तर पहा</button>
+                    </div>
+                </div>
+
+                <!-- Activity 6 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover transition duration-300 flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&q=80&w=600" alt="स्वच्छता अभियान" class="w-full h-48 object-cover">
+                    <div class="p-6 flex-grow">
+                        <div class="text-teal-600 text-sm font-bold mb-2"><i class="fa-solid fa-broom mr-1"></i> समाजोपयोगी</div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">स्वच्छता अभियान</h3>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">'स्वच्छ भारत अभियान' अंतर्गत शाळा परिसर आणि गावात स्वच्छता रॅली व श्रमदान शिबिरांचे आयोजन केले जाते.</p>
+                        <button class="mt-auto text-primary font-bold text-sm hover:text-secondary transition border-b border-primary hover:border-secondary pb-1 inline-block">सविस्तर पहा</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <button class="bg-primary text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-blue-800 transition duration-300 text-lg">
+                    सर्व उपक्रम पहा
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-end mb-10">
+                <div>
+                    <h4 class="text-secondary font-bold text-xl mb-2">स्मृतीचित्रे</h4>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-primary">छायाचित्र दालन</h2>
+                </div>
+                <div class="hidden md:block">
+                    <a href="#" class="text-primary font-bold hover:text-secondary transition">सर्व फोटो पहा &rarr;</a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="col-span-2 row-span-2 overflow-hidden rounded-xl">
+                    <img src="https://images.unsplash.com/photo-1427504494785-319cecb4cefc?auto=format&fit=crop&q=80&w=800" alt="शाळा" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-xl h-48">
+                    <img src="https://images.unsplash.com/photo-1503676382389-4809596d5290?auto=format&fit=crop&q=80&w=400" alt="विद्यार्थी" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-xl h-48">
+                    <img src="https://images.unsplash.com/photo-1604134967494-8a9ed3adea0d?auto=format&fit=crop&q=80&w=400" alt="अध्ययन" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-xl h-48">
+                    <img src="https://images.unsplash.com/photo-1522661067900-ab829854a57f?auto=format&fit=crop&q=80&w=400" alt="खेळ" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-xl h-48">
+                    <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&q=80&w=400" alt="प्रार्थना" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                </div>
+            </div>
+            <div class="mt-6 text-center md:hidden">
+                <a href="#" class="text-primary font-bold hover:text-secondary transition">सर्व फोटो पहा &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notice Board & Contact -->
+    <section id="contact" class="py-16 bg-gray-100 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                
+                <!-- Notice Board -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 border-t-4 border-secondary">
+                    <h3 class="text-2xl font-bold text-primary mb-6 flex items-center gap-3">
+                        <i class="fa-solid fa-clipboard-list text-secondary"></i> सूचना फलक
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="p-4 bg-blue-50 border-l-4 border-primary rounded-r-lg">
+                            <span class="text-xs font-bold text-gray-500 mb-1 block">१५ ऑगस्ट २०२६</span>
+                            <h4 class="font-bold text-gray-800">स्वातंत्र्य दिन ध्वजारोहण कार्यक्रम</h4>
+                            <p class="text-sm text-gray-600 mt-1">सकाळी ७:३० वाजता सर्व विद्यार्थी व पालकांनी उपस्थित राहावे.</p>
+                        </div>
+                        <div class="p-4 bg-green-50 border-l-4 border-accent rounded-r-lg">
+                            <span class="text-xs font-bold text-gray-500 mb-1 block">२ सप्टेंबर २०२६</span>
+                            <h4 class="font-bold text-gray-800">पालक-शिक्षक सभा (PTA)</h4>
+                            <p class="text-sm text-gray-600 mt-1">दुपारी १२:०० वाजता शाळेच्या सभागृहात आयोजन.</p>
+                        </div>
+                        <div class="p-4 bg-yellow-50 border-l-4 border-secondary rounded-r-lg">
+                            <span class="text-xs font-bold text-gray-500 mb-1 block">१० सप्टेंबर २०२६</span>
+                            <h4 class="font-bold text-gray-800">विज्ञान प्रदर्शन सहभाग नोंदणी</h4>
+                            <p class="text-sm text-gray-600 mt-1">इच्छुक विद्यार्थ्यांनी वर्गशिक्षकांकडे नावे द्यावीत.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="bg-primary text-white rounded-2xl shadow-lg p-8 relative overflow-hidden">
+                    <!-- Background Decoration -->
+                    <i class="fa-solid fa-school absolute -bottom-10 -right-10 text-9xl text-white opacity-10"></i>
+                    
+                    <h3 class="text-2xl font-bold mb-6">संपर्क माहिती</h3>
+                    <p class="mb-8 text-blue-100">शाळेसंदर्भात कोणत्याही माहितीसाठी किंवा प्रवेशासाठी आपण खालील पत्त्यावर संपर्क साधू शकता.</p>
+                    
+                    <div class="space-y-6 relative z-10">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">पत्ता:</h4>
+                                <p class="text-blue-100">पीएमश्री जि. प. उच्च प्राथमिक शाळा,<br>मु. पो. देवाडा, पंचायत समिती राजुरा,<br>जिल्हा चंद्रपूर, महाराष्ट्र - ४४२९०५</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">दूरध्वनी:</h4>
+                                <p class="text-blue-100">+९१ ८८८८८ ८८८८८ (मुख्याध्यापक)</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">ई-मेल:</h4>
+                                <p class="text-blue-100">zpschooldewada@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-12 pb-6 border-t-4 border-secondary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-8 gap-6 text-center md:text-left">
+                <div>
+                    <h2 class="text-2xl font-bold mb-2">पीएमश्री जि. प. उ. प्रा. शाळा, देवाडा</h2>
+                    <p class="text-gray-400">पं.स. राजुरा, जि. चंद्रपूर</p>
+                </div>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-secondary transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-secondary transition"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-secondary transition"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-6 text-center text-sm text-gray-500 flex flex-col md:flex-row justify-between items-center">
+                <p>&copy; २०२६ पीएमश्री जि. प. शाळा, देवाडा. सर्व हक्क राखीव.</p>
+                <p class="mt-2 md:mt-0 text-xs">Website designed for Educational Purpose.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Toggle Script -->
+    <script>
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            var menu = document.getElementById('mobile-menu');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+            } else {
+                menu.classList.add('hidden');
+            }
+        });
+
+        // Close mobile menu on link click
+        var mobileLinks = document.querySelectorAll('#mobile-menu a');
+        mobileLinks.forEach(function(link) {
+            link.addEventListener('click', function() {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
